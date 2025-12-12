@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="imageslider.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <style></style>
+  </head>
+
+  <body>
+    <header>
+      <h2 class="logo">Sorva's Bakery</h2>
+      <nav class="navbar">
+        <a href="parallax.html" class="active">Home</a>
+        <a href="imageslider.html">Varian</a>
+        <a href="testimoni.html">Testimoni</a>
+        <a href="formulir.php">Pesan</a>
+      </nav>
+    </header>
+
+    <div>
+      <div class="carousel">
+        <div class="bg-box">
+          <div class="bg active"></div>
+          <div class="bg"></div>
+          <div class="bg"></div>
+          <div class="bg"></div>
+          <div class="bg"></div>
+        </div>
+
+        <div class="img-box">
+          <div class="img-list">
+            <div class="img-slider">
+              <div class="img-item crumbs active" style="--i: 0">
+                <img src="images/original-crumbs.png" />
+              </div>
+              <div class="img-item crumbs" style="--i: 1">
+                <img src="images/redvelvet-crumbs.png" />
+              </div>
+              <div class="img-item crumbs" style="--i: 2">
+                <img src="images/matcha-crumbs.png" />
+              </div>
+              <div class="img-item crumbs" style="--i: 3">
+                <img src="images/brownie-crumbs.png" />
+              </div>
+              <div class="img-item crumbs" style="--i: 4">
+                <img src="images/oreo-crumbs.png" />
+              </div>
+
+              <div class="img-item" style="--i: 0">
+                <img src="images/original-cookie.png" />
+              </div>
+              <div class="img-item" style="--i: 1">
+                <img src="images/redvelvet-cookie.png" />
+              </div>
+              <div class="img-item" style="--i: 2">
+                <img src="images/matcha-cookie.png" />
+              </div>
+              <div class="img-item" style="--i: 3">
+                <img src="images/brownie-cookie.png" />
+              </div>
+              <div class="img-item" style="--i: 4">
+                <img src="images/oreo-cookie.png" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <div class="info-slider">
+            <div class="info-item">
+              <h2>Original 🍪</h2>
+              <p>
+                Inti dari Kehangatan. Cookie Original kami adalah ode kepada
+                kesederhanaan yang sempurna. Adonan buttery dengan sentuhan
+                vanila dari biji asli, dipadukan dengan kepingan besar cokelat
+                hitam semi-manis yang meleleh di mulut. Rasanya chewy di dalam,
+                renyah di luar. Sensasi rumahan yang memuaskan.
+              </p>
+            </div>
+
+            <div class="info-item">
+              <h2>Red Velvet ❤️</h2>
+              <p>
+                Kekayaan yang Memesona. Sebuah cookie yang menggabungkan cita
+                rasa cokelat Belanda yang lembut dengan warna merah beludru yang
+                memikat. Di dalamnya, Anda akan menemukan isian cokelat putih
+                mewah atau lapisan krim keju yang tajam, memberikan kontras rasa
+                sweet & sour yang elegan dan tekstur yang sangat moist.
+              </p>
+            </div>
+
+            <div class="info-item">
+              <h2>Matcha 🍵</h2>
+              <p>
+                Sentuhan Eksotisme Alam. Dibuat dari bubuk Matcha Uji Grade
+                pilihan, cookie ini menawarkan rasa umami yang dalam, seimbang
+                dengan manis yang lembut. Setiap gigitan adalah perjalanan rasa
+                yang menenangkan, seringkali dilengkapi dengan isian kacang
+                macadamia atau serpihan cokelat putih untuk menyeimbangkan aroma
+                earthy dari teh hijau.
+              </p>
+            </div>
+
+            <div class="info-item">
+              <h2>Brownie 🍫</h2>
+              <p>
+                Mimpi Para Chocoholic. Bukan sekadar cookie cokelat, ini adalah
+                pengalaman brownie yang dipanggang menjadi bentuk cookie.
+                Mengandung dua jenis cokelat—bubuk cokelat gelap dan potongan
+                cokelat bittersweet—menghasilkan cookie yang sangat fudgy,
+                intens, dan kental. Rasa cokelatnya pekat dan memabukkan.
+              </p>
+            </div>
+
+            <div class="info-item">
+              <h2>Oreo ⚫</h2>
+              <p>
+                Nostalgia dengan Twist Baru. Kami mencampur remahan biskuit Oreo
+                ke dalam adonan vanilla creamy, menciptakan cookie dengan
+                bintik-bintik hitam putih yang menarik. Teksturnya menggabungkan
+                kelembutan cookie dengan kerenyahan Oreo di setiap gigitan.
+                Manis, creamy, dan familiar.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="large-text">
+          <h2>varians</h2>
+        </div>
+
+        <div class="navigation">
+          <span class="prev-btn">
+            <i class="bx bx-chevron-left"></i>
+          </span>
+
+          <span class="next-btn">
+            <i class="bx bx-chevron-right"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <script src="imageslider.js"></script>
+    <script src="parallax.js"></script>
+  </body>
+</html>

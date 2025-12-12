@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Kings&family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pacifico&family=Pixelify+Sans:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Press+Start+2P&family=Protest+Guerrilla&family=Quicksand:wght@300..700&family=Rye&family=Space+Grotesk:wght@300..700&family=Tangerine:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #eff0f4;
+}
+
+
+/* ==================================== */
+/* 3. NAVBAR (HEADER) STYLING - PARALLAX STYLE */
+/* ==================================== */
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 100;
+    /* Pastikan tidak ada background transparan/blur yang ditambahkan imageslider */
+    background: transparent;
+    backdrop-filter: none;
+}
+
+.logo {
+    font-size: 2em;
+    color: lightblue;
+    pointer-events: none;
+    /* Jarak besar yang Anda inginkan */
+    margin-right: 270px; 
+    font-weight: normal; 
+    text-shadow: none;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    /* Hilangkan margin-left: auto; */
+    margin-left: 0;
+    gap: 40px;
+}
+
+.navbar a {
+    text-decoration: none;
+   
+    color: lightblue;
+    padding: 6px 10px;
+    border-radius: 20px;
+    margin: 0 0;
+    font-weight: 600;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background: lightblue;
+    color: white;
+}
+
+.container {
+    position: relative;
+    max-width: 1200px;
+    width: 100%;
+    padding: 40px;
+}
+
+.container .box {
+    padding: 50px 30px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50% 25% 75% 25%;
+    opacity: .8;
+    border: 3px solid #000;
+}
+
+.card {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    background: transparent;
+    box-shadow:
+        inset 20px 20px 20px rgba(0, 0, 0, .5),
+        5px 25px 20px rgba(0, 0, 0, .5),
+        5px 20px 30px rgba(0, 0, 0, .5),
+        inset -20px -20px 25px rgba(255, 255, 255, .9);
+    border-radius: 60% 40% 50% 50% / 44% 59% 41% 56%;
+    transition: .5s ease-in-out;
+}
+
+.card:hover {
+    border-radius: 50%;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 50px;
+    left: 65px;
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: .9;
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    top: 90px;
+    left: 85px;
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: .9;
+}
+
+.card .card-content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.card-content .name-varian {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10px;
+    color: #333;
+}
+
+.name-varian .name {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.name-varian .varian {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.card-content .rating {
+    display: flex;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.card-content .rating i {
+    font-size: 22px;
+    color: var(--clr);
+    margin: 0 2px;
+    opacity: .75;
+}
+
+.card-content button {
+    position: relative;
+    padding: 8px 35px;
+    background: var(--clr);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, .25);
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    opacity: .75;
+    margin-top: 30px;
+}
+
+.card-content button::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55%;
+    height: 5px;
+    background: rgba(255, 255, 255, .5);
+    border-radius: 5px;
+}
+
+.box .swiper-button-next,
+.box .swiper-button-prev {
+    color: #666;
+}
+
+.box .swiper-button-next {
+    right: 0;
+}
+
+.box .swiper-button-prev {
+    left: 0;
+}
+
+.box .swiper-pagination-bullet {
+    height: 12px;
+    width: 12px;
+    background: #666;
+}

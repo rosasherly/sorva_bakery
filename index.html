@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorva's Bakery</title>
+
+    <!-- BOXICONS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS GABUNGAN -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+      <div class="logo-menu">
+        <h2 class="logo">Sorva's Bakery</h2>
+        <i class="bx bx-menu toggle-btn"></i>
+      </div>
+
+      <ul class="list">
+        <li class="list-item active">
+          <a href="#">
+            <i class="bx bxs-home"></i>
+            <span class="link-name" style="--i: 1">Home</span>
+          </a>
+        </li>
+
+        <li class="list-item">
+          <a href="#">
+            <i class="bx bxs-cookie"></i>
+            <span class="link-name" style="--i: 2">Varian</span>
+          </a>
+        </li>
+
+        <li class="list-item">
+          <a href="#">
+            <i class="bx bxs-message-alt-detail"></i>
+            <span class="link-name" style="--i: 3">Testimoni</span>
+          </a>
+        </li>
+
+        <li class="list-item">
+          <a href="#">
+            <i class="bx bxs-shopping-bags"></i>
+            <span class="link-name" style="--i: 4">Order</span>
+          </a>
+        </li>
+
+        <br /><br />
+        <hr />
+
+        <li class="list-item">
+          <a href="#">
+            <i class="bx bx-user"></i>
+            <span class="link-name" style="--i: 5">Login</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- IMAGE SLIDER -->
+    <div class="carousel">
+      <div class="bg-box">
+        <div class="bg active"></div>
+        <div class="bg"></div>
+        <div class="bg"></div>
+        <div class="bg"></div>
+        <div class="bg"></div>
+      </div>
+
+      <div class="img-box">
+        <div class="img-list">
+          <div class="img-slider">
+            <!-- CRUMBS -->
+            <div class="img-item crumbs active" style="--i: 0">
+              <img src="images/original-crumbs.png" />
+            </div>
+            <div class="img-item crumbs" style="--i: 1">
+              <img src="images/redvelvet-crumbs.png" />
+            </div>
+            <div class="img-item crumbs" style="--i: 2">
+              <img src="images/matcha-crumbs.png" />
+            </div>
+            <div class="img-item crumbs" style="--i: 3">
+              <img src="images/brownie-crumbs.png" />
+            </div>
+            <div class="img-item crumbs" style="--i: 4">
+              <img src="images/oreo-crumbs.png" />
+            </div>
+
+            <!-- COOKIES -->
+            <div class="img-item" style="--i: 0">
+              <img src="images/original-cookie.png" />
+            </div>
+            <div class="img-item" style="--i: 1">
+              <img src="images/redvelvet-cookie.png" />
+            </div>
+            <div class="img-item" style="--i: 2">
+              <img src="images/matcha-cookie.png" />
+            </div>
+            <div class="img-item" style="--i: 3">
+              <img src="images/brownie-cookie.png" />
+            </div>
+            <div class="img-item" style="--i: 4">
+              <img src="images/oreo-cookie.png" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-slider">
+          <div class="info-item">
+            <h2>Original 🍪</h2>
+            <p>
+              Inti dari Kehangatan. Cookie Original kami adalah ode kepada
+              kesederhanaan yang sempurna. Adonan buttery dengan sentuhan vanila
+              dari biji asli, dipadukan dengan kepingan besar cokelat hitam
+              semi-manis yang meleleh di mulut. Rasanya chewy di dalam, renyah
+              di luar. Sensasi rumahan yang memuaskan.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <h2>Red Velvet ❤️</h2>
+            <p>
+              Kekayaan yang Memesona. Sebuah cookie yang menggabungkan cita rasa
+              cokelat Belanda yang lembut dengan warna merah beludru yang
+              memikat. Di dalamnya, Anda akan menemukan isian cokelat putih
+              mewah atau lapisan krim keju yang tajam, memberikan kontras rasa
+              sweet & sour yang elegan dan tekstur yang sangat moist.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <h2>Matcha 🍵</h2>
+            <p>
+              Sentuhan Eksotisme Alam. Dibuat dari bubuk Matcha Uji Grade
+              pilihan, cookie ini menawarkan rasa umami yang dalam, seimbang
+              dengan manis yang lembut. Setiap gigitan adalah perjalanan rasa
+              yang menenangkan, seringkali dilengkapi dengan isian kacang
+              macadamia atau serpihan cokelat putih untuk menyeimbangkan aroma
+              earthy dari teh hijau.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <h2>Brownie 🍫</h2>
+            <p>
+              Mimpi Para Chocoholic. Bukan sekadar cookie cokelat, ini adalah
+              pengalaman brownie yang dipanggang menjadi bentuk cookie.
+              Mengandung dua jenis cokelat—bubuk cokelat gelap dan potongan
+              cokelat bittersweet—menghasilkan cookie yang sangat fudgy, intens,
+              dan kental. Rasa cokelatnya pekat dan memabukkan.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <h2>Oreo ⚫</h2>
+            <p>
+              Nostalgia dengan Twist Baru. Kami mencampur remahan biskuit Oreo
+              ke dalam adonan vanilla creamy, menciptakan cookie dengan
+              bintik-bintik hitam putih yang menarik. Teksturnya menggabungkan
+              kelembutan cookie dengan kerenyahan Oreo di setiap gigitan. Manis,
+              creamy, dan familiar.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="large-text">
+        <h2>varians</h2>
+      </div>
+
+      <div class="navigation">
+        <span class="prev-btn"><i class="bx bx-chevron-left"></i></span>
+        <span class="next-btn"><i class="bx bx-chevron-right"></i></span>
+      </div>
+    </div>
+
+    <!-- JS GABUNGAN -->
+    <script src="script.js"></script>
+  </body>
+</html>

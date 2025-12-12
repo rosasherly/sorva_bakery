@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Original Cookie",
+        "price": 5000,
+        "image": "images/original-cookie.png"
+    },
+    {
+        "id": 2,
+        "name": "Red Velvet Cookie",
+        "price": 6000,
+        "image": "images/redvelvet-cookie.png"
+    },
+    {
+        "id": 3,
+        "name": "Matcha Cookie",
+        "price": 6000,
+        "image": "images/matcha-cookie.png"
+    },
+    {
+        "id": 4,
+        "name": "Brownie Cookie",
+        "price": 6000,
+        "image": "images/brownie-cookie.png"
+    },
+    {
+        "id": 5,
+        "name": "Oreo Cookie",
+        "price": 5000,
+        "image": "images/oreo-cookie.png"
+    }
+]
